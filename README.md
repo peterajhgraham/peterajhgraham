@@ -4,7 +4,7 @@
 <pre>
     🏄‍♂️ Bay Area Native ⛰️
     🧠 Computational Neuroscience Researcher @ Brown 🏫
-    💻 ML Engineer & Researcher 💼
+    💻 Engineering & Investing 💼
 </pre>
 
 </div>
